@@ -1,2 +1,2 @@
-# Gebicz-python
+# Gebicz
 Maciej Lesień
